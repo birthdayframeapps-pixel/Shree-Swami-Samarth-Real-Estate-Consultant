@@ -1,0 +1,1352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shree Swami Samarth Real Estate Consultant - Residential and commercial properties for sale and rent in Kalyan and surrounding areas.">
+<title>Shree Swami Samarth Real Estate Consultant</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "@id": "https://shree-swami-samarth-real-estate-consultant.netlify.app/#realestateagent",
+    "name": "Shree Swami Samarth Real Estate Consultant",
+    "telephone": "+91 98236 00788",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop No.3, Midtown Avenue, Road, behind Shani Mandir Road, Godrej Hill, Khadakpada",
+      "addressLocality": "Kalyan",
+      "addressRegion": "Maharashtra",
+      "postalCode": "421301",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 19.2623864,
+      "longitude": 73.1418698
+    },
+    "hasMap": "https://www.google.com/maps?cid=4307827972159614020",
+    "url": "https://shree-swami-samarth-real-estate-consultant.netlify.app/",
+    "areaServed": {
+      "@type": "City",
+      "name": "Kalyan"
+    },
+    "currenciesAccepted": "INR",
+    "priceRange": "Contact for pricing",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91 98236 00788",
+      "contactType": "customer service",
+      "availableLanguage": ["English", "Hindi", "Marathi"]
+    },
+    "description": "Shree Swami Samarth Real Estate Consultant provides assistance with residential and commercial property buying, selling and rental enquiries in Kalyan, Maharashtra."
+  }
+  </script>
+
+
+<style>
+:root {
+    --primary: #173c68;
+    --secondary: #d6a54a;
+    --dark: #182536;
+    --light: #f5f7fa;
+    --text: #586474;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--dark);
+    line-height: 1.7;
+    background: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+.topbar {
+    background: var(--primary);
+    color: white;
+    padding: 9px 0;
+    font-size: 13px;
+}
+
+.topbar .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.topbar i {
+    color: var(--secondary);
+    margin-right: 7px;
+}
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,.07);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 85px;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: var(--secondary);
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+}
+
+.logo h2 {
+    font-size: 17px;
+    line-height: 1.3;
+    color: var(--primary);
+    font-weight: 800;
+}
+
+.logo span {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #777;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--secondary);
+}
+
+.nav-call {
+    background: var(--secondary);
+    color: white !important;
+    padding: 12px 19px;
+    border-radius: 5px;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 580px;
+    background:
+    linear-gradient(90deg, rgba(10,27,48,.92), rgba(10,27,48,.48)),
+    url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1800&q=85')
+    center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 720px;
+    padding: 85px 0;
+}
+
+.hero-label {
+    color: var(--secondary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 57px);
+    line-height: 1.2;
+    margin: 20px 0;
+    font-weight: 800;
+}
+
+.hero p {
+    color: #e0e6ed;
+    font-size: 16px;
+    max-width: 610px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: var(--secondary);
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+    margin-left: 10px;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: .9;
+}
+
+/* SERVICES */
+
+section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 45px;
+}
+
+.section-heading span {
+    color: var(--secondary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    color: var(--primary);
+    font-size: 34px;
+    line-height: 1.3;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    padding: 35px 28px;
+    background: white;
+    border: 1px solid #e9edf2;
+    border-radius: 9px;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 35px rgba(0,0,0,.09);
+}
+
+.service-icon {
+    width: 60px;
+    height: 60px;
+    background: #eef3f9;
+    color: var(--primary);
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: var(--primary);
+}
+
+.service-card p {
+    color: var(--text);
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.service-card a {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--secondary);
+}
+
+/* ABOUT */
+
+.about {
+    background: var(--light);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-badge {
+    position: absolute;
+    bottom: 25px;
+    right: -20px;
+    background: var(--primary);
+    color: white;
+    padding: 22px;
+    border-radius: 7px;
+    font-weight: 700;
+}
+
+.about-content .small-heading {
+    color: var(--secondary);
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.about-content h2 {
+    color: var(--primary);
+    font-size: 34px;
+    line-height: 1.3;
+    margin: 12px 0 20px;
+}
+
+.about-content p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.features {
+    list-style: none;
+    margin: 22px 0;
+}
+
+.features li {
+    font-size: 13px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.features i {
+    color: var(--secondary);
+    margin-right: 10px;
+}
+
+/* WHY CHOOSE US */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.why-card {
+    text-align: center;
+    padding: 25px 17px;
+    border: 1px solid #e9edf2;
+    border-radius: 8px;
+}
+
+.why-card i {
+    font-size: 30px;
+    color: var(--secondary);
+    margin-bottom: 15px;
+}
+
+.why-card h3 {
+    color: var(--primary);
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.why-card p {
+    color: var(--text);
+    font-size: 12px;
+}
+
+/* PROJECTS */
+
+.projects {
+    background: var(--light);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.project-card img {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.project-card:hover img {
+    transform: scale(1.04);
+}
+
+.project-image {
+    overflow: hidden;
+}
+
+.project-info {
+    padding: 22px;
+}
+
+.project-info h3 {
+    color: var(--primary);
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.project-info p {
+    color: var(--text);
+    font-size: 12px;
+    margin-bottom: 13px;
+}
+
+.status {
+    display: inline-block;
+    background: #edf5ed;
+    color: #388447;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 5px 11px;
+    border-radius: 20px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--light);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.contact-info, .contact-form {
+    background: white;
+    padding: 35px;
+    border-radius: 9px;
+}
+
+.contact-info h3, .contact-form h3 {
+    font-size: 21px;
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+.contact-item i {
+    width: 43px;
+    height: 43px;
+    background: #edf3fa;
+    color: var(--primary);
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.contact-item h4 {
+    font-size: 14px;
+    color: var(--primary);
+}
+
+.contact-item p {
+    font-size: 12px;
+    color: var(--text);
+    word-break: break-word;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #e0e5eb;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--secondary);
+}
+
+.contact-form textarea {
+    height: 115px;
+    resize: vertical;
+}
+
+.map iframe {
+    display: block;
+    width: 100%;
+    height: 370px;
+    border: 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #112944;
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+footer h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+    color: var(--secondary);
+}
+
+footer p, footer li, footer a {
+    color: #c6d0dc;
+    font-size: 12px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer li {
+    margin-bottom: 10px;
+}
+
+footer a:hover {
+    color: var(--secondary);
+}
+
+.footer-bottom {
+    border-top: 1px solid #30445a;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 11px;
+    color: #b7c3d1;
+}
+
+/* FLOATING BUTTONS */
+
+.floating-buttons {
+    position: fixed;
+    right: 20px;
+    bottom: 22px;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.float-btn {
+    width: 53px;
+    height: 53px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: white;
+    font-size: 22px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.2);
+}
+
+.whatsapp {
+    background: #25D366;
+}
+
+.phone {
+    background: var(--primary);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .services-grid, .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 700px) {
+    .topbar .container {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .navbar {
+        min-height: 72px;
+    }
+
+    .logo h2 {
+        font-size: 14px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: white;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 6%;
+        gap: 0;
+        box-shadow: 0 10px 15px rgba(0,0,0,.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .nav-call {
+        display: inline-block;
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 510px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+
+    .section-heading h2,
+    .about-content h2 {
+        font-size: 28px;
+    }
+
+    .services-grid, .projects-grid,
+    .about-grid, .contact-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid {
+        gap: 35px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .about-badge {
+        right: 10px;
+    }
+
+    .contact-info, .contact-form {
+        padding: 25px 20px;
+    }
+
+    .btn-outline {
+        margin: 12px 0 0;
+    }
+}
+
+@media(max-width: 400px) {
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="container">
+        <div><i class="fas fa-map-marker-alt"></i> Kalyan, Maharashtra</div>
+        <div><i class="fas fa-phone"></i> +91 98236 00788</div>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-building"></i>
+            </div>
+            <div>
+                <h2>Shree Swami Samarth Real Estate Consultant</h2>
+               
+            </div>
+        </a>
+
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#properties">Properties</a></li>
+            <li><a href="#contact">Contact</a></li>
+           
+        </ul>
+
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="hero-label">Your Property, Our Priority</span>
+
+            <h1>Your Trusted Real Estate Partner</h1>
+
+            <p>
+                Shree Swami Samarth Real Estate Consultant
+                helps you explore residential and commercial
+                property opportunities. Find suitable flats,
+                shops, godowns and plots for buying, selling
+                and renting in Kalyan and nearby locations.
+            </p>
+
+            <a href="#contact" class="btn btn-primary">
+                Explore Our Services <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <a href="tel:+919823600788" class="btn btn-outline">
+                <i class="fas fa-phone"></i> Call Now
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>What We Offer</span>
+            <h2>Our Real Estate Services</h2>
+            <p>
+                Property assistance for residential and commercial
+                requirements, from finding the right space to
+                completing your transaction.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-house"></i></div>
+                <h3>Property Sales</h3>
+                <p>
+                    Explore residential flats, commercial spaces
+                    and plots available for purchase in different
+                    locations.
+                </p>
+                <a href="#contact">Enquire Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-key"></i></div>
+                <h3>Property Rental</h3>
+                <p>
+                    Find rental options for residential and
+                    commercial requirements with assistance
+                    throughout your search.
+                </p>
+                <a href="#contact">Enquire Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-city"></i></div>
+                <h3>Commercial Properties</h3>
+                <p>
+                    Explore shops, offices and godowns for
+                    business requirements, purchase or lease.
+                </p>
+                <a href="#contact">Enquire Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-warehouse"></i></div>
+                <h3>Godown Leasing</h3>
+                <p>
+                    Assistance in finding suitable storage
+                    and commercial warehouse spaces.
+                </p>
+                <a href="#contact">Enquire Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-map"></i></div>
+                <h3>Plot Transactions</h3>
+                <p>
+                    Explore available land and plot opportunities
+                    for residential and investment purposes.
+                </p>
+                <a href="#contact">Enquire Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-handshake"></i></div>
+                <h3>Property Consultation</h3>
+                <p>
+                    Get assistance with property selection,
+                    enquiries and transaction-related guidance.
+                </p>
+                <a href="#contact">Enquire Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="container about-grid">
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85"
+                alt="Modern residential property">
+            <div class="about-badge">
+                Real Estate<br>Consultancy
+            </div>
+        </div>
+
+        <div class="about-content">
+
+            <span class="small-heading">ABOUT OUR BUSINESS</span>
+
+            <h2>Shree Swami Samarth Real Estate Consultant</h2>
+
+            <p>
+                We assist individuals, families and businesses
+                in exploring real estate opportunities in Kalyan
+                and surrounding areas.
+            </p>
+
+            <p>
+                Whether you are looking to purchase a home,
+                rent a commercial shop, lease a godown or
+                explore available plots, our aim is to make
+                your property search easier and more convenient.
+            </p>
+
+            <ul class="features">
+                <li><i class="fas fa-check-circle"></i> Residential Property Assistance</li>
+                <li><i class="fas fa-check-circle"></i> Commercial Property Solutions</li>
+                <li><i class="fas fa-check-circle"></i> Buying, Selling and Rental Assistance</li>
+                <li><i class="fas fa-check-circle"></i> Property Enquiry Support</li>
+                <li><i class="fas fa-check-circle"></i> Serving Kalyan and Nearby Areas</li>
+            </ul>
+
+            <a href="#contact" class="btn btn-primary">Contact Us</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section>
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Why Work With Us</span>
+            <h2>Why Choose Us</h2>
+            <p>
+                We focus on making your property search
+                convenient, clear and straightforward.
+            </p>
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+                <i class="fas fa-handshake"></i>
+                <h3>Personal Assistance</h3>
+                <p>Support throughout your property enquiry and search.</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-tags"></i>
+                <h3>Property Options</h3>
+                <p>Explore different property types and opportunities.</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-file-contract"></i>
+                <h3>Transaction Guidance</h3>
+                <p>Assistance with property-related discussions and documentation.</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-location-dot"></i>
+                <h3>Local Knowledge</h3>
+                <p>Property assistance across Kalyan and nearby locations.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROPERTY GALLERY -->
+<section class="projects" id="properties">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Explore Properties</span>
+            <h2>Property Opportunities</h2>
+            <p>
+                Discover different types of residential
+                and commercial property opportunities.
+                Contact us for current availability.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80"
+                    alt="Residential apartment">
+                </div>
+                <div class="project-info">
+                    <h3>Residential Properties</h3>
+                    <p><i class="fas fa-location-dot"></i> Kalyan and Surrounding Areas</p>
+                    <span class="status">Enquire for Availability</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80"
+                    alt="Commercial office property">
+                </div>
+                <div class="project-info">
+                    <h3>Commercial Spaces</h3>
+                    <p><i class="fas fa-location-dot"></i> Commercial Locations</p>
+                    <span class="status">Enquire for Availability</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80"
+                    alt="Open land property">
+                </div>
+                <div class="project-info">
+                    <h3>Plots and Land</h3>
+                    <p><i class="fas fa-location-dot"></i> Various Locations</p>
+                    <span class="status">Enquire for Availability</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80"
+                    alt="Modern residential home">
+                </div>
+                <div class="project-info">
+                    <h3>Premium Homes</h3>
+                    <p><i class="fas fa-location-dot"></i> Kalyan West</p>
+                    <span class="status">Enquire for Availability</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80"
+                    alt="Office space">
+                </div>
+                <div class="project-info">
+                    <h3>Office Spaces</h3>
+                    <p><i class="fas fa-location-dot"></i> Kalyan and Nearby Areas</p>
+                    <span class="status">Enquire for Availability</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80"
+                    alt="Residential villa">
+                </div>
+                <div class="project-info">
+                    <h3>Independent Properties</h3>
+                    <p><i class="fas fa-location-dot"></i> Nearby Locations</p>
+                    <span class="status">Enquire for Availability</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Get In Touch</span>
+            <h2>Contact Us</h2>
+            <p>
+                Looking for a property or have a real estate
+                enquiry? Get in touch with us.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+                <h3>Our Information</h3>
+
+                <div class="contact-item">
+                    <i class="fas fa-building"></i>
+                    <div>
+                        <h4>Business Name</h4>
+                        <p>Shree Swami Samarth Real Estate Consultant</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone Number</h4>
+                        <p><a href="tel:+919823600788">+91 98236 00788</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Office Address</h4>
+                        <p>
+                            Shop No.3, Midtown Avenue, Road,
+                            behind Shani Mandir Road, Godrej Hill,
+                            Khadakpada, Kalyan, Maharashtra 421301
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Property Enquiries</h4>
+                        <p>Contact us for property-related enquiries and assistance.</p>
+                    </div>
+                </div>
+
+                <a class="btn btn-primary" href="tel:+919823600788">
+                    <i class="fas fa-phone"></i> Call Us Now
+                </a>
+            </div>
+
+            <div class="contact-form">
+                <h3>Send Your Enquiry</h3>
+
+                <form id="enquiryForm">
+                    <input type="text" id="name" placeholder="Your Name" required>
+
+                    <input type="tel" id="phone" placeholder="Your Phone Number" required>
+
+                    <input type="email" id="email" placeholder="Your Email Address">
+
+                    <select id="requirement" required>
+                        <option value="">Select Property Requirement</option>
+                        <option>Property Purchase</option>
+                        <option>Property Sale</option>
+                        <option>Residential Rental</option>
+                        <option>Commercial Rental</option>
+                        <option>Godown / Warehouse</option>
+                        <option>Plot / Land</option>
+                        <option>Other Enquiry</option>
+                    </select>
+
+                    <textarea id="message" placeholder="Tell us about your requirement"></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fab fa-whatsapp"></i> Send Enquiry
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- MAP -->
+<div class="map">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3766.459212604916!2d73.1418698!3d19.2623864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be797a387d5ed03%3A0x3baa2e8da858ddc3!2sShree%20Swami%20Samarth%20Real%20Estate%20Consultant!5e0!3m2!1sen!2sin!4v1797654585569!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>Shree Swami Samarth Real Estate Consultant</h3>
+                <p>
+                    We provides assistance with residential and
+                    commercial property buying, selling and
+                    rental enquiries in Kalyan and nearby areas.
+                </p>
+                <br>
+                <p>
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+919823600788">+91 98236 00788</a>
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#properties">Properties</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Our Services</h3>
+                <ul>
+                    <li>Property Sales & Purchase</li>
+                    <li>Residential Rentals</li>
+                    <li>Shop Rentals</li>
+                    <li>Godown Leasing</li>
+                    <li>Plot Transactions</li>
+                    <li>Property Consultation</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © <span id="year"></span>
+            Shree Swami Samarth Real Estate Consultant.
+            All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+<!-- FLOATING CONTACT BUTTONS -->
+<div class="floating-buttons">
+
+    <a href="https://wa.me/919823600788"
+       class="float-btn whatsapp"
+       target="_blank"
+       aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="tel:+919823600788"
+       class="float-btn phone"
+       aria-label="Call">
+        <i class="fas fa-phone"></i>
+    </a>
+
+</div>
+
+<script>
+
+// Mobile navigation
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', function() {
+    navLinks.classList.toggle('active');
+
+    const icon = menuToggle.querySelector('i');
+
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-times');
+});
+
+// Close mobile menu after selecting a link
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', function() {
+        navLinks.classList.remove('active');
+
+        const icon = menuToggle.querySelector('i');
+        icon.classList.add('fa-bars');
+        icon.classList.remove('fa-times');
+    });
+});
+
+// Dynamic copyright year
+document.getElementById('year').textContent =
+    new Date().getFullYear();
+
+// WhatsApp enquiry form
+document.getElementById('enquiryForm').addEventListener('submit', function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const requirement = document.getElementById('requirement').value;
+    const message = document.getElementById('message').value.trim();
+
+    if (!name || !phone || !requirement) {
+        alert('Please fill in the required fields.');
+        return;
+    }
+
+    const whatsappMessage =
+        "Hello Shree Swami Samarth Real Estate Consultant,\n\n" +
+        "I would like to enquire about your services.\n\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Email: " + email + "\n" +
+        "Requirement: " + requirement + "\n" +
+        "Message: " + message;
+
+    const whatsappURL =
+        "https://wa.me/919823600788?text=" +
+        encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, '_blank');
+
+});
+
+</script>
+
+</body>
+</html>
